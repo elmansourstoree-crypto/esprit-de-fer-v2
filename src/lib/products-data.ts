@@ -158,6 +158,8 @@ export const PRODUCTS: ProductData[] = [
     isFeatured: true,
     isLimited: false,
     tags: ["jogger", "chocolat", "forge-origin"],
+    rating: "4.70",
+    reviewCount: 89,
     sortOrder: 3,
   },
 ];
