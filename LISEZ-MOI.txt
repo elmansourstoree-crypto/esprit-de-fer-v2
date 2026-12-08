@@ -1,0 +1,46 @@
+============================================================
+  ESPRIT DE FER - PROJET COMPLET + ADMIN
+  Fichier généré le 02/12/2026
+============================================================
+
+CONTENU DU ZIP :
+- Site e-commerce complet (Next.js 16 + React 19)
+- Interface Admin complète : /admin
+  - Connexion par mot de passe (ADMIN_PASSWORD ou edf2025)
+  - Statistiques en temps réel
+  - Gestion produits (CRUD complet)
+  - Gestion commandes / devis (statuts)
+- Base de données Neon PostgreSQL configurée (.env inclus)
+- Correction appliquée : src/lib/products-data.ts réparé
+- Correction appliquée : neon.ts SUPPRIMÉ (bloquait le build Vercel)
+
+INSTALLATION SUR VOTRE PC :
+1. Décompressez ce ZIP où vous voulez (ex: C:\PROJETS\WEBSITES ECOM\esprit-de-fer-main-admin)
+2. Ouvrez un terminal dans ce dossier
+3. Lancez :
+   npm install
+   npm run dev
+4. Ouvrez http://localhost:3000/admin
+   Mot de passe : edf2025 (à changer ensuite)
+
+DÉPLOIEMENT VERCEL (recommandé) :
+1. Créez un dépôt GitHub vide (ex: esprit-de-fer-v2)
+2. Dans le dossier du projet :
+   git init
+   git add .
+   git commit -m "feat: site complet avec admin"
+   git branch -M main
+   git remote add origin https://github.com/VOTRE-COMPTE/esprit-de-fer-v2.git
+   git push -u origin main
+3. Sur vercel.com/new -> Importez le dépôt
+4. Ajoutez les variables d'environnement :
+   DATABASE_URL = (déjà dans .env, copiez-la)
+   ADMIN_PASSWORD = edf2025 (ou votre mot de passe)
+5. Deploy -> le site sera en ligne en 1 minute
+
+DÉPLOIEMENT CLOUDFLARE PAGES :
+- Build command : npx @cloudflare/next-on-pages@1
+- Ajoutez NPM_FLAGS = --legacy-peer-deps
+- + DATABASE_URL et ADMIN_PASSWORD
+
+============================================================
